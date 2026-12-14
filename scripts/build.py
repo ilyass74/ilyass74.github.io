@@ -123,6 +123,8 @@ def build():
     pages=[('/', 'Ilyass Chakir — Data Engineering & AI',home()),('/projects/','Project index | Ilyass Chakir',explorer()),('/experience/','Professional experience | Ilyass Chakir',experience()),('/about/','About & contact | Ilyass Chakir',about())]
     pages += [('/projects/'+p['slug']+'/',p['title']+' — Engineering study | Ilyass Chakir',case(p)) for p in PROJECTS]
     for path,title,body in pages:
+        if path == '/':
+            continue  # The cinematic homepage is copied from public/index.html.
         dest=OUT/path.strip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True)
         desc=next((p['dek'] for p in PROJECTS if path=='/projects/'+p['slug']+'/'),'Independent engineering work in data systems, applied AI and geospatial products. PFE internship from February 2027.')
         dest.write_text(page(path,title,body,desc),encoding='utf-8')

@@ -6,6 +6,8 @@ ANSUF leads the collection as an independent entrepreneurial tourism technology
 project for Morocco. The portfolio includes detailed studies for all 13 original
 projects, implementation references, scoped results and a downloadable CV.
 
+The Unseen V4 cinematic homepage is authored in `public/index.html`, its companion scripts, stylesheet and assets. The original project case-study URLs continue to work.
+
 ## Edit and build
 
 Requires Node.js 20+ and Python 3.10+. No dependency installation is needed.
@@ -27,7 +29,7 @@ The preview runs at http://127.0.0.1:4173 (override with PORT).
 - `.site/public.json`: public origin used for canonical and sharing metadata.
 
 After editing, rebuild, verify and commit the updated source and docs directory.
-`.nojekyll` preserves the generated files. All project narratives are readable
+`.nojekyll` preserves the generated files. The archived project narratives are readable
 without JavaScript; filtering and diagram exploration are progressive enhancements.
 
 ## Content and privacy
@@ -41,3 +43,5 @@ results retain their test scope. The CV is copied unchanged from the owner's fil
 Website content and original diagrams: Ilyass Chakir. Existing project screenshots
 and experiment plots retain their original project context. No new blanket license
 is implied for third-party material.
+
+[Visual credits](public/asset-credits.md)

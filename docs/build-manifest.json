@@ -7,9 +7,21 @@
     "bytes": 1718,
     "sha256": "a68e41e7e445289865578018aabe76a3db33556e1ad1ebbbd5c9af3911fe49d1"
   },
+  "asset-credits.md": {
+    "bytes": 1536,
+    "sha256": "3935f7145d7f88e9cc9ee54d2c6c42bc00c33550904d2dd22dd6821e60720adb"
+  },
+  "exhibition.css": {
+    "bytes": 7541,
+    "sha256": "65ab79ddd7246b6b8aa4968bdbbcb191024cd29853399b8dfc8444b6c0e41e0f"
+  },
   "favicon.svg": {
-    "bytes": 200,
-    "sha256": "2fe53a0f487a3aac25bdc1ff10087264cc38f12c47b06547ef0e918d26a17ea3"
+    "bytes": 201,
+    "sha256": "f93d9b3eb681440a3bb172d5b8831f85b9f36c543324eb5efa398365bc225aed"
+  },
+  "fieldwork.js": {
+    "bytes": 15513,
+    "sha256": "918e8273f8bdaf7b29b4ae382d376764571ed5e51598d645e07ce4fdacada8e3"
   },
   "Ilyass_Chakir_CV_PFE_2027.pdf": {
     "bytes": 35027,
@@ -20,12 +32,20 @@
     "sha256": "064b77e4d6503bb4726893f0d017da625e4fc9d4741700d9c8d18241744a8738"
   },
   "index.html": {
-    "bytes": 15932,
-    "sha256": "8a04f8345b8c93dfa4b42d3f27f85f279ceba2e1cfeee3301130035e49c84c62"
+    "bytes": 24788,
+    "sha256": "2ba3c70b65c862dadb0521b661a7502827a0495973317a5e8a210d149d8f98b6"
+  },
+  "instruments.js": {
+    "bytes": 5256,
+    "sha256": "bf8937f617bc1fcb4aca38b0b40c5b3ae7f6c147050d147e4c3b8cedbdae060c"
   },
   "interactions.js": {
-    "bytes": 3856,
-    "sha256": "4d9ce1555b422f0ea7949487812ee9d5724b4c41986c54f482cd660f721e7d21"
+    "bytes": 3924,
+    "sha256": "1edfe45491da29341a5a2b3deefba1618e015c61af0c1c264540a7a5c8ce5bd9"
+  },
+  "main.js": {
+    "bytes": 31914,
+    "sha256": "6b68d2a5825d10f2204d75335abf151653e5cb60072faef24a82da5f066359d2"
   },
   "robots.txt": {
     "bytes": 74,
@@ -36,8 +56,12 @@
     "sha256": "a7f6c120248a9ac52d0ef38e5f7237f9805f3b2a62339dd0c99c2082e4ab5346"
   },
   "style.css": {
-    "bytes": 32941,
-    "sha256": "14043bdb68af1ac4272bc7e2760d5bf668984ce71884f4f996a653413a4f69f3"
+    "bytes": 32984,
+    "sha256": "e877b6d9901153bb841a6b549331d857d471dc4c4d98e52b997449d905aafb9d"
+  },
+  "workspace.js": {
+    "bytes": 5092,
+    "sha256": "ecd1bda0450946035356f99d72fe44f3db711d5f42b9f3be66de12b7e8cf73bc"
   },
   "_headers": {
     "bytes": 155,
@@ -47,7 +71,119 @@
     "bytes": 6819,
     "sha256": "8ea5df8d4ed91c92a691710c5fc766410d178c95b5f3e5d3d1043dfe12cdb089"
   },
+  "assets/ansuf-ask.webp": {
+    "bytes": 25554,
+    "sha256": "127a6addd36374bfd9676564736bd381a6697c84cc39caad09de48f5913dd25d"
+  },
+  "assets/ansuf-assist.webp": {
+    "bytes": 32452,
+    "sha256": "1c83e9937c805bfba03e5f4aa1afcbf2368470cad0ebb370cfd6d56fc896e9d3"
+  },
+  "assets/ansuf-et.webp": {
+    "bytes": 44752,
+    "sha256": "97990cfec28da049034c20bd1b277c426b9357a50e326b04f95e795513bb60de"
+  },
+  "assets/ansuf-explore.webp": {
+    "bytes": 34746,
+    "sha256": "b7824504fb7b80e99dac9542c18a7ff54efb29b9b41f4538d19f4bf4236b582d"
+  },
+  "assets/ansuf-home.webp": {
+    "bytes": 42338,
+    "sha256": "9d3f6dc6843e1df3031f41fe8e1cd4c10323efec5820891f6fa99156a9ba1a41"
+  },
+  "assets/ansuf-map.webp": {
+    "bytes": 16460,
+    "sha256": "a82a726021569b4caf7467cdaf46808465c0472782ce0af672f5200b56126108"
+  },
+  "assets/ansuf-move.webp": {
+    "bytes": 26948,
+    "sha256": "920741ccca662a38196cdfefc63e61f60e70d9d86eafa79a009cbfcda4193827"
+  },
+  "assets/ansuf-nearby.webp": {
+    "bytes": 30502,
+    "sha256": "650a6584cff4dc0333c959495d2eea8f58cfc9d8f5c07c72d199281e3f126539"
+  },
+  "assets/ansuf-pulse.webp": {
+    "bytes": 26700,
+    "sha256": "32fce00f8801c420398e4ceb5087a238c2275251ee26736ce5693acc8ca2039d"
+  },
+  "assets/ansuf-rafika.webp": {
+    "bytes": 43448,
+    "sha256": "a1a44b5b8cc26599fd61d6288281901dbf84856d77a758e8897bc480467911f2"
+  },
+  "assets/ansuf-reserve.webp": {
+    "bytes": 37464,
+    "sha256": "e430401ddee625c7a70c0dd9e561f3c977c73f258ad8c9838159fbdd7db568b6"
+  },
   "assets/aqua-ml-comparison.png": {
+    "bytes": 79071,
+    "sha256": "760fad25988be2b5d9f11a53547bdfd1fc1b5c08d5f6ce226a6075cf92b5664a"
+  },
+  "assets/aqua-ui.webp": {
+    "bytes": 54684,
+    "sha256": "717b126d80781b9eb012c079525789e362fbf20b5cda81448e5fa80f32e2c894"
+  },
+  "assets/assistant-ui.webp": {
+    "bytes": 5900,
+    "sha256": "6ddfa3c2d9b973979ca1b3a8c6cf3a7f97e1a6728d03f6d8f21f7eaf3876e28b"
+  },
+  "assets/dawn.webp": {
+    "bytes": 408508,
+    "sha256": "2ae6fcf3cf49700f6ab11756464d211231ace10dfe5c6d67b1ea1f54b51e56a7"
+  },
+  "assets/desk.webp": {
+    "bytes": 192654,
+    "sha256": "6872245845ab3e1cb32ac6e350224c167ed5e92ad507945447860923c2dff104"
+  },
+  "assets/end.webp": {
+    "bytes": 168240,
+    "sha256": "527ef157b3a931dae55b1490123310880fc70e5226667a17e1dc1e2422db9c87"
+  },
+  "assets/ibm-plex-mono-latin-400-normal.woff2": {
+    "bytes": 14648,
+    "sha256": "7ced53420784c93cecccb7c27237594f0e41e5a7990581565f0aef8eda9e9d2f"
+  },
+  "assets/ibm-plex-mono-LICENSE.txt": {
+    "bytes": 5299,
+    "sha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f"
+  },
+  "assets/ic.svg": {
+    "bytes": 288,
+    "sha256": "51b0c75f3932a3d4025826816fcdb6f3ebff1acc73d9214594496ecef8cd2821"
+  },
+  "assets/Ilyass-Chakir.pdf": {
+    "bytes": 123079,
+    "sha256": "a911518cc55dc69fa04c9d3a2a4ed26175798f115410315f56f43dcb7b756951"
+  },
+  "assets/intro.mp4": {
+    "bytes": 10752493,
+    "sha256": "29414869d869eeb2f5996fb341dbaffb204dda8b75c39ed6cbf7a958fdb93de8"
+  },
+  "assets/intro.webm": {
+    "bytes": 1532893,
+    "sha256": "82b45d0ee29c3e25c1f1bb786224180de185f2f502a608e02b0b20f79efd6b7a"
+  },
+  "assets/manrope-latin-wght-normal.woff2": {
+    "bytes": 24532,
+    "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+  },
+  "assets/manrope-LICENSE.txt": {
+    "bytes": 4386,
+    "sha256": "638bcd49dc65d44e9b7c427147ace7929dce7f1b51ea36c841c00c1fd500df21"
+  },
+  "assets/money-ui.webp": {
+    "bytes": 63766,
+    "sha256": "7732ca521386a0a2963bcf7c0c9541b0d9f68f554f1d7d2e32e609d4bcad6c51"
+  },
+  "assets/nerve.png": {
+    "bytes": 27503,
+    "sha256": "09830488aaccdbfc8077604c365f029f8dd6dc21e98ac0270aba8fb55f24ccac"
+  },
+  "assets/night.webp": {
+    "bytes": 472296,
+    "sha256": "a2f94b1172dc2e670e5074d6cab78ac74b45ec23eace92a5d70ab7ae831179e4"
+  },
+  "assets/results.png": {
     "bytes": 79071,
     "sha256": "760fad25988be2b5d9f11a53547bdfd1fc1b5c08d5f6ce226a6075cf92b5664a"
   },
@@ -58,6 +194,10 @@
   "assets/retail-orders.jpg": {
     "bytes": 279609,
     "sha256": "58252cc94acefb7b233c1b5d2675170db7dd3a896a866b1097b161942daf10eb"
+  },
+  "assets/riad.webp": {
+    "bytes": 367294,
+    "sha256": "b904f8c1c054acbca64660421c1d6fcaeecfbbae382c1c0b1396f85769be64a2"
   },
   "assets/social-cover.png": {
     "bytes": 38492,
