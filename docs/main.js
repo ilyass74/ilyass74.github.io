@@ -226,8 +226,41 @@ function iris(){
  }
  stop()
 }
-function stop(){clearTimeout(guard);v.pause();v.hidden=true;$('#skip').hidden=true;$('#filmprofile').hidden=true;$('#ui').inert=false;$('#ui').hidden=false;try{sessionStorage.setItem('unseen-played','1')}catch{}}
-function play(){v.currentTime=0;v.hidden=false;$('#skip').hidden=false;$('#filmprofile').hidden=false;$('#ui').inert=true;$('#ui').hidden=true;guard=setTimeout(stop,5500);v.play().catch(stop)}
+const portraitFilm = matchMedia('(orientation: portrait) and (max-width: 900px)')
+// Horizontal subject centres measured against the original landscape frames.
+const filmCentres = [[0,.615], [1.2,.63], [2.4,.62], [3.6,.55], [4.5,.52], [5.2,.51], [6,.45], [6.7,.46], [7.2,.565], [10.08,.565]]
+let frameHandle
+function framePortraitFilm(time) {
+ if (!portraitFilm.matches || v.hidden || !v.videoWidth) return
+ const fraction = Math.min(1, v.clientWidth * v.videoHeight / (v.clientHeight * v.videoWidth))
+ const next = filmCentres.findIndex(([seconds]) => seconds > time)
+ let centre = filmCentres.at(-1)[1]
+ if (next > 0) {
+  const [t0, x0] = filmCentres[next - 1], [t1, x1] = filmCentres[next]
+  const f = (time - t0) / (t1 - t0)
+  centre = x0 + (x1 - x0) * f * f * (3 - 2 * f)
+ }
+ const offset = fraction < 1 ? (centre - fraction / 2) / (1 - fraction) : .5
+ main.style.setProperty('--film-focus', Math.max(0, Math.min(1, offset)) * 100 + '%')
+ main.style.setProperty('--film-progress', String(v.duration > 0 ? Math.min(1, time / v.duration) : 0))
+}
+function followFilm() {
+ if (frameHandle != null) v.cancelVideoFrameCallback(frameHandle)
+ frameHandle = undefined
+ if (v.hidden || !portraitFilm.matches) return
+ framePortraitFilm(v.currentTime)
+ if (!v.requestVideoFrameCallback) return
+ const update = (_, frame) => {
+  framePortraitFilm(frame.mediaTime)
+  if (!v.hidden && portraitFilm.matches) frameHandle = v.requestVideoFrameCallback(update)
+ }
+ frameHandle = v.requestVideoFrameCallback(update)
+}
+portraitFilm.addEventListener('change', followFilm)
+v.addEventListener('loadedmetadata', () => framePortraitFilm(v.currentTime))
+v.addEventListener('timeupdate', () => { if (!v.requestVideoFrameCallback) framePortraitFilm(v.currentTime) })
+function stop(){clearTimeout(guard);v.pause();v.hidden=true;followFilm();$('#skip').hidden=true;$('#filmprofile').hidden=true;$('#ui').inert=false;$('#ui').hidden=false;try{sessionStorage.setItem('unseen-played','1')}catch{}}
+function play(){v.currentTime=0;v.hidden=false;main.style.setProperty('--film-progress','0');followFilm();$('#skip').hidden=false;$('#filmprofile').hidden=false;$('#ui').inert=true;$('#ui').hidden=true;guard=setTimeout(stop,5500);v.play().catch(stop)}
 $('#filmprofile').onclick=()=>{stop();modal('profile')};$('#skip').onclick=stop;v.onended=iris;v.onplaying=()=>clearTimeout(guard);v.onerror=()=>{stop();$('#back').hidden=!page}
 v.onwaiting=()=>{clearTimeout(guard);guard=setTimeout(stop,5000)}
 let flow

@@ -12,16 +12,16 @@
     "sha256": "3935f7145d7f88e9cc9ee54d2c6c42bc00c33550904d2dd22dd6821e60720adb"
   },
   "exhibition.css": {
-    "bytes": 7541,
-    "sha256": "65ab79ddd7246b6b8aa4968bdbbcb191024cd29853399b8dfc8444b6c0e41e0f"
+    "bytes": 8934,
+    "sha256": "db8167a4674bf06f5f3be77ac55993b6836d7ca82132800b6895b6edd5694769"
   },
   "favicon.svg": {
     "bytes": 201,
     "sha256": "f93d9b3eb681440a3bb172d5b8831f85b9f36c543324eb5efa398365bc225aed"
   },
   "fieldwork.js": {
-    "bytes": 15513,
-    "sha256": "918e8273f8bdaf7b29b4ae382d376764571ed5e51598d645e07ce4fdacada8e3"
+    "bytes": 15566,
+    "sha256": "1023903c3514d9d4adcf89b7c3fbe1d7d1e9d6bd68b7540c9136de074b9db6d8"
   },
   "Ilyass_Chakir_CV_PFE_2027.pdf": {
     "bytes": 35027,
@@ -32,20 +32,20 @@
     "sha256": "064b77e4d6503bb4726893f0d017da625e4fc9d4741700d9c8d18241744a8738"
   },
   "index.html": {
-    "bytes": 24788,
-    "sha256": "2ba3c70b65c862dadb0521b661a7502827a0495973317a5e8a210d149d8f98b6"
+    "bytes": 24844,
+    "sha256": "dabc6ba64e969105cbed1137b29d901a087413688d84a72663e76986bf295509"
   },
   "instruments.js": {
-    "bytes": 5256,
-    "sha256": "bf8937f617bc1fcb4aca38b0b40c5b3ae7f6c147050d147e4c3b8cedbdae060c"
+    "bytes": 5290,
+    "sha256": "427bafb21540b8cdad1456c7b3a4ee233955bcea52ec5853408462fb1da049ad"
   },
   "interactions.js": {
     "bytes": 3924,
     "sha256": "1edfe45491da29341a5a2b3deefba1618e015c61af0c1c264540a7a5c8ce5bd9"
   },
   "main.js": {
-    "bytes": 31914,
-    "sha256": "6b68d2a5825d10f2204d75335abf151653e5cb60072faef24a82da5f066359d2"
+    "bytes": 33729,
+    "sha256": "f7cfb68de764e6a24d27c015c7520888c7b37de89be0e31863407ba0c86f0ee3"
   },
   "robots.txt": {
     "bytes": 74,
@@ -60,8 +60,8 @@
     "sha256": "e877b6d9901153bb841a6b549331d857d471dc4c4d98e52b997449d905aafb9d"
   },
   "workspace.js": {
-    "bytes": 5092,
-    "sha256": "ecd1bda0450946035356f99d72fe44f3db711d5f42b9f3be66de12b7e8cf73bc"
+    "bytes": 5115,
+    "sha256": "d88e2fd42fe867da000ac87a40976f02aeccc1959011a38ee93113f5b4307b74"
   },
   "_headers": {
     "bytes": 155,
@@ -144,12 +144,12 @@
     "sha256": "7ced53420784c93cecccb7c27237594f0e41e5a7990581565f0aef8eda9e9d2f"
   },
   "assets/ibm-plex-mono-LICENSE.txt": {
-    "bytes": 5299,
-    "sha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f"
+    "bytes": 5392,
+    "sha256": "03b9b5ee8909a33418aaebfa6a807da48c6edebdde79b5b026258a2463e2919b"
   },
   "assets/ic.svg": {
-    "bytes": 288,
-    "sha256": "51b0c75f3932a3d4025826816fcdb6f3ebff1acc73d9214594496ecef8cd2821"
+    "bytes": 289,
+    "sha256": "1c5a4f5e97d424630b745f97684249f74096a00f81dda4a63aeaceaa9b34e8a5"
   },
   "assets/Ilyass-Chakir.pdf": {
     "bytes": 123079,
@@ -168,8 +168,8 @@
     "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
   },
   "assets/manrope-LICENSE.txt": {
-    "bytes": 4386,
-    "sha256": "638bcd49dc65d44e9b7c427147ace7929dce7f1b51ea36c841c00c1fd500df21"
+    "bytes": 4479,
+    "sha256": "206d1ed3dcbba4de31869b7349e07751b72cae7e2c4739f02982d705dcf1a1f3"
   },
   "assets/money-ui.webp": {
     "bytes": 63766,
